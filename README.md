@@ -2,7 +2,7 @@
 
 # Samuel Melo
 
-### QA Engineer · Quality Engineering · Test Automation
+### QA Automation Engineer · Quality Engineering · Playwright & TypeScript · API Testing & CI/CD · Selenium & Java
 
 **Turning software risks into sound test strategies, maintainable automation, and actionable quality insights.**
 
@@ -42,13 +42,15 @@ The website is the home for articles and learning resources; the GitHub reposito
 
 | Project | What it demonstrates | Stack |
 | :--- | :--- | :--- |
-| **[Playwright Automation Lab](https://github.com/samuelmmjr/playwright-automation-lab)** | UI and API automation, Page Object Model, cross-browser execution, test evidence, and GitHub Actions CI | Playwright · TypeScript |
+| **[Professional Playwright Framework](https://github.com/samuelmmjr/professional-playwright-framework)** | Framework architecture: API and E2E layers, Service Layer, typed API client, custom fixtures, `storageState` authentication, negative tests, tags, and GitHub Actions CI | Playwright · TypeScript |
+| **[RestAssured API Testing Framework](https://github.com/samuelmmjr/restassured-api-testing-framework)** | REST API testing in Java: BDD scenarios with Cucumber, JSON Schema contract validation, dynamic test data, Allure reports, and CI pipelines | Java · RestAssured · JUnit 5 · Cucumber |
 | **[Cypress Automation Lab](https://github.com/samuelmmjr/cypress-automation-lab)** | UI and API scenarios, isolated test data, focused Page Objects, reporting, and CI | Cypress · JavaScript |
+| **[Playwright Automation Lab](https://github.com/samuelmmjr/playwright-automation-lab)** | UI and API automation, Page Object Model, cross-browser execution, test evidence, and GitHub Actions CI | Playwright · TypeScript |
 | **[Playwright Starter Lab](https://github.com/samuelmmjr/playwright-starter-lab)** | A beginner-friendly progression through locators, assertions, synchronization, and a complete E2E flow | Playwright · JavaScript |
 
-The **Automation Lab** demonstrates more structured test engineering; the **Starter Lab** is intentionally introductory and designed for learning.
+The three Playwright repositories form a learning path, from the **Starter Lab** (fundamentals) to the **Automation Lab** (structured suite) and the **Professional Framework** (framework engineering).
 
-### Engineering decisions explored in these labs
+### Engineering decisions explored in these projects
 
 - **Test design:** validate meaningful behavior and business outcomes, not just successful clicks or HTTP status codes.
 - **Maintainability:** use Page Objects and reusable components where they reduce duplication without hiding test intent.
@@ -56,7 +58,7 @@ The **Automation Lab** demonstrates more structured test engineering; the **Star
 - **Reliability:** prefer observable application states over arbitrary delays; investigate failures with reports and traces.
 - **Continuous integration:** run automated suites independently of a developer's local environment.
 
-All showcased labs use public practice applications and examples, not client systems or proprietary code.
+All showcased projects use public practice applications and examples, not client systems or proprietary code.
 
 ---
 
@@ -64,10 +66,10 @@ All showcased labs use public practice applications and examples, not client sys
 
 | Area | Tools and practices |
 | :--- | :--- |
-| **Test automation** | Playwright, TypeScript, Cypress, Selenium WebDriver, Page Object Model |
-| **API and integration testing** | REST APIs, contract and schema validation, authentication flows |
-| **CI/CD and tooling** | Jenkins, GitHub Actions, Git, Docker |
-| **Languages** | TypeScript, JavaScript, Java, SQL |
+| **Test automation** | Playwright, TypeScript, Cypress, Selenium WebDriver, Page Object Model, BDD (Cucumber / Gherkin) |
+| **API and integration testing** | REST APIs, RestAssured, Postman, JSON Schema contract validation, authentication flows |
+| **CI/CD and tooling** | GitHub Actions, Jenkins, Git, Docker, Allure |
+| **Languages and data** | TypeScript, JavaScript, Java, SQL (Oracle, PostgreSQL) |
 | **Performance and quality management** | Apache JMeter, Jira, Xray, Qase, risk-based testing, test traceability |
 
 ### How I approach quality
