@@ -47,6 +47,7 @@ The website is the home for articles and learning resources; the GitHub reposito
 | **[Cypress Automation Lab](https://github.com/samuelmmjr/cypress-automation-lab)** | UI and API scenarios, isolated test data, focused Page Objects, reporting, and CI | Cypress · JavaScript |
 | **[Playwright Automation Lab](https://github.com/samuelmmjr/playwright-automation-lab)** | UI and API automation, Page Object Model, cross-browser execution, test evidence, and GitHub Actions CI | Playwright · TypeScript |
 | **[Playwright Starter Lab](https://github.com/samuelmmjr/playwright-starter-lab)** | A beginner-friendly progression through locators, assertions, synchronization, and a complete E2E flow | Playwright · JavaScript |
+| **[Playwright AI Testing Lab](https://github.com/samuelmmjr/playwright-ai-testing-lab)** | AI-assisted test generation with Playwright MCP and a CLAUDE.md of framework rules, with human review | Playwright · TypeScript · Claude Code |
 
 The three Playwright repositories form a learning path, from the **Starter Lab** (fundamentals) to the **Automation Lab** (structured suite) and the **Professional Framework** (framework engineering).
 
@@ -85,6 +86,8 @@ My professional experience also includes establishing QA processes from scratch,
 I explore practical uses of generative AI in **test design, risk analysis, regression prioritization, and automation development**.
 
 AI can assist with analysis and implementation, but its output still requires engineering judgment, review, and validation.
+
+See it in practice in the [AI Testing Lab](https://github.com/samuelmmjr/playwright-ai-testing-lab). The rules file I use to keep AI-generated Playwright tests consistent is free (in Portuguese): [CLAUDE.md for Playwright](https://playqalab.com.br/qa-com-ia?utm_source=github&utm_medium=perfil#isca).
 
 ---
 
